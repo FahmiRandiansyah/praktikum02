@@ -109,3 +109,20 @@ td input[type="number"] {
   margin-top: 0.5rem;
   padding-top: 0.5rem;
 }
+
+/* checkout.html */
+
+/* Hero Section */
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 20%;
+}
+
+.hero .img {
+  background-color: aqua;
+  width: 100px;
+  height: 100px;
+}
